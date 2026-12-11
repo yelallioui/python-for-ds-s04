@@ -9,7 +9,7 @@ Ce dépôt contient **mon TP de la séance 4**. Deux notebooks, à faire **dans 
 | **1** | **Partie 1 · Pratiquer** : 24 exercices en 5 parties : regrouper, croiser, combiner, dater, appliquer | environ 2 h | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yelallioui/python-for-ds-s04/blob/main/tp-seance-04.ipynb) |
 | **2** | **Partie 2 · Mini‑projet Titanic** : regrouper, croiser, fusionner, dater, puis écrire un tableau enrichi et sa synthèse | environ 1 h | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yelallioui/python-for-ds-s04/blob/main/mini-projet-04/mini-projet-04.ipynb) |
 
-📽️ **Diapos de la séance** : [les feuilleter sur la page du cours](https://yelallioui.github.io/python-for-ds/#diapos-s4) ou [télécharger le PDF](https://yelallioui.github.io/python-for-ds/presentations/Diapos-S4-Pandas-croiser.pdf). Les notebooks y renvoient par numéro de diapo.
+📽️ **Page de la séance** : [programme, plan des diapos et aide-mémoire](https://yelallioui.github.io/python-for-ds/seance-4-pandas-croiser/) sur le site du cours, ou les diapos en [PDF](https://yelallioui.github.io/python-for-ds/presentations/Diapos-S4-Pandas-croiser.pdf). Les notebooks y renvoient par numéro de diapo.
 
 ---
 
