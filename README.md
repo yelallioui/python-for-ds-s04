@@ -83,7 +83,7 @@ Votre dépôt est **public** : je peux le lire sans invitation. **Envoyez‑moi 
 
 ## 💻 Sur votre ordinateur (sans Colab)
 
-1. Installez **Python 3** avec Jupyter (le plus simple : [Anaconda](https://www.anaconda.com/download)), ou VS Code avec l'extension Jupyter. Pandas doit être installé : `pip install pandas` (déjà présent avec Anaconda).
+1. Installez **Python 3** avec Jupyter (le plus simple : [Anaconda](https://www.anaconda.com/download)), ou VS Code avec l'extension Jupyter. Pandas doit être installé, **en version 2.2 ou plus** (l'exercice D4 utilise `resample("ME")`) : `pip install -U pandas` (Anaconda récent l'a déjà).
 2. Téléchargez le dépôt (**Code ▸ Download ZIP**) ou clonez‑le, puis **décompressez‑le** si besoin.
 3. Ouvrez chaque notebook **depuis son dossier**, sans le déplacer : la partie 1 depuis le dossier du dépôt (elle lit `mini-projet-04/data/titanic.csv`, à côté), le mini‑projet depuis `mini-projet-04/`.
 
